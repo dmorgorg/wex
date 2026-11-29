@@ -312,6 +312,52 @@
 
 		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
 
+		<WE {levels}>
+			Evaluate {@html ki`\displaystyle \lim_{x \to \infty} \left(\frac{x^2}{x+1}-\frac{x^2}{x-1}\right)`}
+
+			{#snippet solution()}
+				{@html kd`
+				 	\begin{aligned}
+				 		\lim_{x \to \infty}\left(\frac{x^2}{x+1}-\frac{x^2}{x-1}\right)&=
+						\lim_{x \to \infty}\frac{x^2(x-1)-x^2(x+1)}{(x+1)(x-1))}\\[10pt]&=
+						\lim_{x \to \infty}\frac{-2x^2}{x^2-1}\\[10pt]&=
+						\lim_{x \to \infty}\frac{-2}{1-1/x^2}\\[10pt]&=-2						
+					\end{aligned}
+				`}
+			{/snippet}
+
+			{#snippet answer()}
+				{@html ki`\displaystyle \lim_{x \to \infty} \left(\frac{x^2}{x+1}-\frac{x^2}{x-1}\right)=-2`}
+			{/snippet}
+		</WE>
+
+		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+
+		<WE {levels}>
+			Evaluate {@html ki`\displaystyle \lim_{x \to -\infty} \sqrt{x^2+2x}-\sqrt{x^2-2x}`}
+
+			{#snippet solution()}
+				{@html kd`
+				 	\begin{aligned}
+				 		\lim_{x \to -\infty} \sqrt{x^2+2x}-\sqrt{x^2-2x}&=
+				 		\lim_{x \to -\infty} \frac{\left(\sqrt{x^2+2x}-\sqrt{x^2-2x}\right)\left(\sqrt{x^2+2x}+\sqrt{x^2-2x}\right)}{\sqrt{x^2+2x}+\sqrt{x^2-2x}}\\[10pt]
+						&=\lim_{x \to -\infty} \frac{(x^2+2x)-(x^2-2x)}{\sqrt{x^2+2x}+\sqrt{x^2-2x}}\\[10pt]
+						&=\lim_{x \to -\infty} \frac{4x}{|x|\sqrt{1+2/x}+|x|\sqrt{1-2/x}}\\
+						&=\lim_{x \to -\infty} \frac{4x}{-x\sqrt{1+2/x}-x\sqrt{1-2/x}}\\
+						&=\lim_{x \to -\infty} \frac{-4}{\sqrt{1+2/x}+\sqrt{1-2/x}}\\
+						&=\frac{-4}{\sqrt{1+0}+\sqrt{1-0}}\\
+						&=-2										
+					\end{aligned}
+				`}
+			{/snippet}
+
+			{#snippet answer()}
+				{@html ki`\displaystyle \lim_{x \to -\infty} \sqrt{x^2+2x}-\sqrt{x^2-2x}=-2`}
+			{/snippet}
+		</WE>
+
+		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+
 		<!-- <WE {levels}>
 			Evaluate {@html ki`\displaystyle \lim_{x \to -\infty} \frac{\sqrt{9x^2 + 1}}{x+2}`}
 
@@ -323,7 +369,6 @@
 				?
 			{/snippet}
 		</WE> -->
-
 		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
 
 		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->

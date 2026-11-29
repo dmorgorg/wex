@@ -8,7 +8,7 @@
 	const topMatter = {
 		theme: 'math',
 		headerLeft: ['WorkedExampl.es', true, '/'],
-		headerRight: ['1. Limits', false], // statics, strength, fluids
+		headerRight: ['1. Limits and Continuity', false], // statics, strength, fluids
 	}
 </script>
 
@@ -225,13 +225,13 @@
 				(except possibly at {@html ki`a`} itself). As {@html ki`x`} approaches {@html ki`a`}, {@html ki`f(x)`}
 				<strong>tends to infinity</strong>
 				if, for any {@html ki`N>0`}, there exists a {@html ki`\delta>0`}
-				such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)>N`}. <br />We write {@html ki`\displaystyle\lim_{x\to a}F(x)=+\infty`}.<br
+				such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)>N`}. We write {@html ki`\displaystyle\lim_{x\to a}F(x)=+\infty`}.<br
 				/><br />
 				Let {@html ki`f`} be a function defined at every number in some open interval containing {@html ki`f`},
 				(except possibly at {@html ki`a`} itself). As {@html ki`x`} approaches {@html ki`a`}, {@html ki`f(x)`}
 				<strong>tends to negative infinity</strong>
 				if, for any {@html ki`N<0`}, there exists a {@html ki`\delta>0`}
-				such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)<N`}. <br />We write {@html ki`\displaystyle\lim_{x\to a}F(x)=-\infty`}.<br
+				such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)<N`}. We write {@html ki`\displaystyle\lim_{x\to a}F(x)=-\infty`}.<br
 				/>
 			{/snippet}
 		</Definition>

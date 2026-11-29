@@ -10,7 +10,7 @@
 <div class="container {topMatter.theme}">
 	<Header {topMatter} />
 	<main>
-		<ul class="alkesItalic">
+		<ul class="outer alkesItalic">
 			<li class="math discipline">
 				Mathematics
 				<ul>
@@ -18,180 +18,96 @@
 						Calculus
 						<ol>
 							<li class="topic">
-								Limits
-								<ul>
-									<li><a href="/math/calculus/limits/defs">Definitions and Theorems.</a></li>
+								Limits and Continuity:
+								<ol class="sub-topic">
 									<li>
-										Worked Examples:
-										<ol>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/01basic">Basic&nbsp;Limits</a>
-											</li>
-											<li class="inline sub-topic">
-												<!-- the code is for non-breaking hyphen -->
-												<a href="/math/calculus/limits/02oneSided">One&#8209;sided&nbsp;Limits</a>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/03infinity"
-													>Limits&nbsp;at&nbsp;Infinity&nbsp;and&nbsp;Infinite&nbsp;Limits</a
-												>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/03trigonometric"
-													><strike>Trigonometric&nbsp;Limits</strike></a
-												>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/04explog">
-													<strike>Exponential&nbsp;and&nbsp;Logarithmic&nbsp;Limits</strike>
-												</a>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/05Lhopital"
-													><strike> L'Hôpital's&nbsp;Rule</strike>
-												</a>
-											</li>
-
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/07piecewise"
-													><strike>Piecewise&nbsp;Functions</strike></a
-												>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/08parameters"
-													><strike>Limits&nbsp;with&nbsp;Parameters</strike></a
-												>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/09squeeze"
-													><strike>Squeeze&nbsp;Theorem&nbsp;and&nbsp;Special&nbsp;Limits</strike
-													></a
-												>
-											</li>
-											<li class="inline sub-topic">
-												<a href="/math/calculus/limits/10multi"
-													><strike>Multivariable&nbsp;Limits</strike></a
-												>
-											</li>
-										</ol>
+										<a href="/math/calculus/limits/defs">Definitions and Theorems.</a><br />
 									</li>
-								</ul>
+									<li>Examples:</li>
+									<li>
+										<a href="/math/calculus/limits/01basic">Limits&nbsp;of&nbsp;a&nbsp;Function</a>
+									</li>
+									<li>
+										<!-- the code is for non-breaking hyphen -->
+										<a href="/math/calculus/limits/02oneSided">One&#8209;sided&nbsp;Limits</a>
+									</li>
+									<li>
+										<a href="/math/calculus/limits/03infinity"
+											>Limits&nbsp;at&nbsp;Infinity&nbsp;and&nbsp;Infinite&nbsp;Limits</a
+										>
+									</li>
+								</ol>
 							</li>
+
 							<li class="topic"><strike>Differentiation</strike></li>
 							<li class="topic"><strike>Integration</strike></li>
 						</ol>
 					</li>
 				</ul>
 			</li>
-			<li class="statics"><strike>Statics</strike></li>
-			<li class="fluids"><strike>Fluids</strike></li>
+			<li class="statics discipline">
+				<strike>Statics</strike>
+				<ol>
+					<li class="topic"><strike>Math Review</strike></li>
+					<li class="topic"><strike>Force Vectors</strike></li>
+					<li class="topic"><strike>Equilibrium of a Particle</strike></li>
+					<li class="topic"><strike>Centroids</strike></li>
+					<li class="topic"><strike>Moments</strike></li>
+					<li class="topic"><strike>Equilibrium of Rigid Bodies</strike></li>
+					<li class="topic"><strike>Method of Joints</strike></li>
+					<li class="topic"><strike>Method of Sections</strike></li>
+					<li class="topic"><strike>Complex Frames</strike></li>
+				</ol>
+			</li>
+			<li class="fluids discipline"><strike>Fluids</strike></li>
 		</ul>
 	</main>
 </div>
 
 <style lang="scss">
 	main {
-		ol {
-			counter-reset: outer-list; /* limits, differentiation,... */
-			padding-left: 2.5rem;
-
-			ul {
-				// border: 1px solid red;
-
-				li {
-					// border: 1px solid green;
-					padding-left: 0rem;
-					margin-left: -1rem;
-					// background: pink;
-					li {
-						margin-left: 1rem;
-						display: inline;
-					}
-				}
-				ol {
-					counter-reset: inline-list;
-					padding-left: 0rem;
-				}
-			}
-
-			& > li {
-				counter-increment: outer-list;
-			}
-		}
-		ul {
+		ul.outer {
+			border: 1px solid blue;
+			font-size: 125%;
 			list-style-type: none;
+			margin-inline: auto;
+			margin-top: 0;
+			padding: 0;
+		}
+		// calculus
+		li.subject {
+			font-size: 0.8em;
+			list-style-type: none;
+		}
+		li.topic {
+			counter-reset: topic-list; /*limits, differentiation, int.. */
+			font-size: 0.8rem;
+			margin-left: 1rem;
+		}
+		ol.sub-topic {
+			margin-left: 0;
 			padding-left: 0;
 
 			li {
-				margin-bottom: 1rem;
-				padding-left: 0rem;
-				li {
-					margin-bottom: 0;
-					li {
-						li {
-							color: grey;
-						}
-					}
-				}
-			}
-
-			ul {
-				padding-left: 1rem;
-				/* ul {
-					padding-left: 1rem;
-				} */
-			}
-		}
-
-		li.inline {
-			display: inline;
-		}
-
-		ol > li.inline {
-			counter-increment: inline-list;
-
-			& > a::before {
-				content: counter(outer-list) '.' counter(inline-list, decimal) ':\00a0';
-			}
-
-			&:not(:last-child)::after {
-				/* content: '\00a0\2014'; */
-				content: '\00a0\00a0\00a0';
-			}
-		}
-
-		li {
-			&.discipline {
-				font-size: 1rem;
-			}
-			&.subject {
-				font-size: 0.95rem;
-			}
-			&.topic {
-				font-size: 0.9rem;
-			}
-			&.sub-topic {
-				font-size: 0.8rem;
-			}
-		}
-
-		ul li a {
-			color: inherit;
-			text-decoration: none;
-
-			&:hover {
-				text-decoration: underline;
+				color: grey;
+				display: inline;
 			}
 		}
 	}
-
-	ul,
-	ol {
-		margin-block: 0;
-
-		ul,
-		ol {
-			font-size: 95%;
+	.no-number {
+		list-style-type: none;
+	}
+	.inline {
+		display: inline;
+	}
+	a {
+		color: inherit;
+		text-decoration: none;
+		&:hover {
+			text-decoration: underline;
 		}
+	}
+	.discipline {
+		margin-bottom: 2rem;
 	}
 </style>
