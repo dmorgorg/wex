@@ -6,7 +6,7 @@
 	const topMatter = {
 		theme: 'math',
 		headerLeft: ['WorkedExampl.es', true, '/'],
-		headerRight: ['One-sided Limits', false],
+		headerRight: ['1. Limits', false],
 	}
 </script>
 
@@ -153,10 +153,11 @@
 		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
 
 		<WE {levels}>
-			If {@html ki`f(x)=\small\begin{cases}
-   3x+2 &\text{if } c<4 \\
-   5x+k &\text{if } c\geqslant 4
-\end{cases}`}, find {@html ki`k`} so that {@html ki`\lim_{x\to 4} f(x)`} exists.
+			If {@html ki`
+			f(x)=\small	\begin{cases}
+										3x+2 &\text{if } c<4 \\
+										5x+k &\text{if } c\geqslant 4
+									\end{cases}`}, find {@html ki`k`} so that {@html ki`\lim_{x\to 4} f(x)`} exists.
 			{#snippet solution()}
 				{@html kd`
 				\lim_{x\to 4^-} f(x)= \lim_{x\to 4^-} 3x+2= 3(4)+2 = 14\\[10pt]
@@ -177,18 +178,10 @@
 	main {
 		counter-reset: section-counter 1 subsection-counter 2 subsubsection-counter 0 problem-counter 0;
 	}
-	h4 {
-		display: block;
-		font-size: 120%;
-		/* margin-top: 1rem; */
-		/* border: 1px solid black; */
-		padding-block: 1rem;
-	}
 
-	ol.center {
-		/* border: 1px solid green; */
+	/* ol.center {
 		margin-inline: auto;
 		max-width: 80%;
 		width: fit-content;
-	}
+	} */
 </style>

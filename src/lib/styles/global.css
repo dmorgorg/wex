@@ -12,9 +12,9 @@
   --math-primary: #0a0;
   --math-scrollbar-color-hover: #060;
   --math-white: #f8fff8;
-  --statics-primary: #a00;
+  --statics-primary: #b80000;
   --statics-scrollbar-color-hover: #c00;
-  --statics-white: #efeded;
+  --statics-white: #f3efef;
   --fluids-primary: #0aa;
   --fluids-scrollbar-color-hover: #0cc;
   --fluids-white: #edefef;
@@ -51,6 +51,7 @@ body {
 .container main {
   flex: 1;
   font-family: alkesItalic;
+  font-size: 120%;
   padding: 1em;
   overflow-y: auto;
   scrollbar-gutter: stable;
@@ -58,6 +59,9 @@ body {
 }
 .container main::-webkit-scrollbar {
   width: 16px;
+}
+.container main h4 {
+  margin-top: 0;
 }
 .container main a.defs {
   color: inherit;

@@ -17,9 +17,9 @@
 	--math-scrollbar-color-hover: #060;
 	--math-white: #f8fff8;
 
-	--statics-primary: #a00;
+	--statics-primary: #b80000;
 	--statics-scrollbar-color-hover: #c00;
-	--statics-white: #efeded;
+	--statics-white: #f3efef;
 
 	--fluids-primary: #0aa;
 	--fluids-scrollbar-color-hover: #0cc;
@@ -62,12 +62,17 @@ body {
 	main {
 		flex: 1;
 		font-family: alkesItalic;
+		font-size: 120%;
 		padding: 1em;
 		overflow-y: auto;
 		scrollbar-gutter: stable;
 		scrollbar-width: auto;
 		&::-webkit-scrollbar {
 			width: 16px;
+		}
+
+		h4 {
+			margin-top: 0;
 		}
 
 		a.defs {

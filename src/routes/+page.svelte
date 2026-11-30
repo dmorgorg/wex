@@ -47,19 +47,36 @@
 			</li>
 			<li class="statics discipline">
 				<strike>Statics</strike>
-				<ol>
-					<li class="topic"><strike>Math Review</strike></li>
-					<li class="topic"><strike>Force Vectors</strike></li>
-					<li class="topic"><strike>Equilibrium of a Particle</strike></li>
-					<li class="topic"><strike>Centroids</strike></li>
-					<li class="topic"><strike>Moments</strike></li>
-					<li class="topic"><strike>Equilibrium of Rigid Bodies</strike></li>
-					<li class="topic"><strike>Method of Joints</strike></li>
-					<li class="topic"><strike>Method of Sections</strike></li>
-					<li class="topic"><strike>Complex Frames</strike></li>
-				</ol>
+				<ul class="no-style">
+					<li>
+						<ol>
+							<li class="topic"><a href="/statics/01math"><strike>Math Review</strike></a></li>
+							<li class="topic"><strike>Force Vectors</strike></li>
+							<li class="topic"><strike>Equilibrium of a Particle</strike></li>
+							<li class="topic"><strike>Centroids</strike></li>
+							<li class="topic"><strike>Moments</strike></li>
+							<li class="topic"><strike>Equilibrium of Rigid Bodies</strike></li>
+							<li class="topic"><strike>Method of Joints</strike></li>
+							<li class="topic"><strike>Method of Sections</strike></li>
+							<li class="topic"><a href="/statics/09CF"><strike>Complex Frames</strike></a></li>
+						</ol>
+					</li>
+				</ul>
 			</li>
-			<li class="fluids discipline"><strike>Fluids</strike></li>
+			<li class="fluids discipline">
+				<strike>Fluids</strike>
+				<ul class="no-style">
+					<li>
+						<ol>
+							<li class="topic"><strike>The Nature of Fluids and Pressure Measurement</strike></li>
+							<li class="topic" value="3">
+								<strike>The Flow of Fluids and Bernoulli's Equation</strike>
+							</li>
+							<li class="topic" value="12"><strike>Open Channel Flow</strike></li>
+						</ol>
+					</li>
+				</ul>
+			</li>
 		</ul>
 	</main>
 </div>
@@ -67,22 +84,27 @@
 <style lang="scss">
 	main {
 		ul.outer {
-			border: 1px solid blue;
+			// border: 1px solid blue;
 			font-size: 125%;
 			list-style-type: none;
 			margin-inline: auto;
 			margin-top: 0;
 			padding: 0;
 		}
+		.no-style {
+			list-style-type: none;
+		}
 		// calculus
 		li.subject {
-			font-size: 0.8em;
+			font-size: 0.9em;
 			list-style-type: none;
+			padding-left: 0;
+			margin-left: 0;
 		}
 		li.topic {
 			counter-reset: topic-list; /*limits, differentiation, int.. */
 			font-size: 0.8rem;
-			margin-left: 1rem;
+			// margin-left: 1rem;
 		}
 		ol.sub-topic {
 			margin-left: 0;
