@@ -60,7 +60,7 @@
 
 		font-family: jost;
 		/* font-family: quicksand; */
-		font-size: 90%;
+		// font-size: 90%;
 		margin-block: 0.75em;
 		padding: 0.5em 1em;
 	}
@@ -106,7 +106,7 @@
 		font: inherit;
 		font-size: 85%;
 		padding: 0.125em 0.75em;
-		width: 7rem;
+		width: 10em;
 
 		&:hover {
 			/* ,&[aria-expanded='true'] { */

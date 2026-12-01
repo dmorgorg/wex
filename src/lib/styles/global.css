@@ -51,21 +51,21 @@ body {
 .container main {
   flex: 1;
   font-family: alkesItalic;
-  font-size: 120%;
   padding: 1em;
   overflow-y: auto;
   scrollbar-gutter: stable;
   scrollbar-width: auto;
 }
 .container main::-webkit-scrollbar {
-  width: 16px;
+  width: 18px;
 }
 .container main h4 {
-  margin-top: 0;
+  padding-top: 1em;
+  font-size: 1.2em;
 }
 .container main a.defs {
   color: inherit;
-  font-size: 80%;
+  font-size: 90%;
   text-align: right;
   margin-top: -0.75rem;
   float: right;
@@ -258,7 +258,7 @@ blockquote .katex {
 }
 @media (min-width: 768px) {
   html {
-    font-size: 18px;
+    font-size: 20px;
   }
   .container main {
     padding: 1em 3em;
@@ -266,7 +266,7 @@ blockquote .katex {
 }
 @media (min-width: 1024px) {
   html {
-    font-size: 20px;
+    font-size: 21px;
   }
   .container main {
     padding: 1em 5em;

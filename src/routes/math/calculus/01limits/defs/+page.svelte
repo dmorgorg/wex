@@ -306,12 +306,22 @@
 				Continuity on an Interval
 			{/snippet}
 			{#snippet body()}
-				<div>
-					{@html ki`f`} is <strong>continuous on interval</strong>
-					{@html ki`I`} if it is continuous at each point of {@html ki`I`}. <br />
-					{@html ki`f`} is a <strong>continuous function</strong> if {@html ki`f`} is continuous at every
-					point of its domain.
-				</div>
+				{@html ki`f`} is <strong>continuous on interval</strong>
+				{@html ki`I`} if it is continuous at each point of {@html ki`I`}. <br />
+				{@html ki`f`} is a <strong>continuous function</strong> if {@html ki`f`} is continuous at every
+				point of its domain.
+			{/snippet}
+		</Definition>
+
+		<Definition {levels}>
+			{#snippet defn()}
+				A Removable Continuity
+			{/snippet}
+			{#snippet body()}
+				If a function {@html ki`f`}, discontinuous at {@html ki`a`}, can be redefined at the single
+				point {@html ki`a`} so that {@html ki`f`} becomes continuous at {@html ki`a`}, then {@html ki`f`}
+				has a <strong>removable discontinuity</strong> at {@html ki`a`}. Otherwise, the
+				discontinuity at {@html ki`a`} is an <strong>essential discontinuity</strong>.
 			{/snippet}
 		</Definition>
 
@@ -358,29 +368,47 @@
 				</ol>
 			{/snippet}
 		</Theorem>
+
+		<Theorem {levels}>
+			{#snippet title()}
+				The Max-Min Theorem
+			{/snippet}
+			{#snippet body()}
+				If {@html ki`f(x)`} is continuous on the closed, finite interval {@html ki`[a,b]`}, then
+				there exist numbers {@html ki`x_1`} and {@html ki`x_2`} in {@html ki`[a,b]`} such that, for all
+				{@html ki`x`} in {@html ki`[a,b]`}, {@html ki`f(x_1)\le f(x)\le f(x_2)`}. In other words, {@html ki`f`}
+				has an absolute minimum value {@html ki`m=f(x_1)`} at point {@html ki`x_1`} and an absolute maximum
+				value {@html ki`M=f(x_2)`} at point {@html ki`x_2`}.
+			{/snippet}
+		</Theorem>
+
+		<Theorem {levels}>
+			{#snippet title()}
+				The Intermediate-Value Theorem
+			{/snippet}
+			{#snippet body()}
+				If {@html ki`f(x)`} is continuous on the closed, finite interval {@html ki`[a,b]`}, and if {@html ki`s`}
+				is a number between {@html ki`f(a)`} and {@html ki`f(b)`}, then there exists a number {@html ki`c`}
+				in {@html ki`[a,b]`} such that {@html ki`f(c)=s`}.
+			{/snippet}
+		</Theorem>
 	</main>
 </div>
 
 <style>
 	main {
-		counter-reset: section-counter 1 subsection-counter 0 subsubsection-counter 0 problem-counter 0
-			theorem-counter 0;
+		counter-reset: section-counter 1 subsection-counter 0 subsubsection-counter 0 theorem-counter 0;
 	}
+
 	ol {
 		width: fit-content;
 		margin-inline: auto;
 		li {
-			margin-bottom: 0.75rem;
+			margin-bottom: 0.75em;
 		}
 	}
-	h4 {
-		font-size: 120%;
-	}
+
 	.center {
 		text-align: center;
-	}
-	div {
-		width: fit-content;
-		margin-inline: auto;
 	}
 </style>

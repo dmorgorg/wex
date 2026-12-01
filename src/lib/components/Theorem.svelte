@@ -47,6 +47,7 @@
 		border-radius: 0.125em;
 		box-shadow: 2px 2px 12px 3px #ccc;
 		font-size: 1em;
+		padding-inline: 1em;
 	}
 
 	.theorem::before {
@@ -97,6 +98,7 @@
 		margin-inline: auto;
 		padding-top: 1rem;
 		padding-bottom: 0;
+		padding-inline: 1em;
 		width: fit-content;
 	}
 </style>

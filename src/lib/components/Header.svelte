@@ -31,8 +31,8 @@
 
 <style>
 	header h3 {
-		font-size: 1rem;
-		margin-block: 0;
+		font-size: 1.25em;
+		/* margin-block: 0; */
 		margin-top: 0.125em;
 	}
 </style>

@@ -98,6 +98,7 @@
 		margin-inline: auto;
 		padding-top: 1rem;
 		padding-bottom: 0;
+		padding-inline: 1em;
 		width: fit-content;
 	}
 </style>

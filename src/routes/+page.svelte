@@ -40,6 +40,11 @@
 													>Limits&nbsp;at&nbsp;Infinity&nbsp;and&nbsp;Infinite&nbsp;Limits</a
 												>
 											</li>
+											<li>
+												<a href="/math/calculus/01limits/04continuity/"
+													>Continuity&nbsp;of&nbsp;a&nbsp;Function</a
+												>
+											</li>
 										</ol>
 									</li>
 								</ol>
@@ -102,14 +107,14 @@
 		}
 		// calculus
 		li.subject {
-			font-size: 0.8em;
+			font-size: 0.9em;
 			list-style-type: none;
 			padding-left: 0;
 			margin-left: 0;
 		}
 		li.topic {
 			counter-reset: topic-list; /*limits, differentiation, int.. */
-			font-size: 0.8rem;
+			font-size: 0.8em;
 			// margin-left: 1rem;
 		}
 		ol.sub-topic {
