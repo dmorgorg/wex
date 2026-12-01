@@ -38,7 +38,7 @@
 				except possibly at the number {@html ki`a`} itself. The
 				<strong
 					>limit of {@html ki`\bm {f(x)}`} as {@html ki`\bm x`} approaches {@html ki`\bm a`} is {@html ki`\bm L`}</strong
-				>, written {@html ki`\lim_{x \to a} f(x)=L`}, if the following statement is true: For any {@html ki`\epsilon > 0`}
+				>, written {@html ki`\lim_{x \to a} f(x)=L`}, if the following title is true: For any {@html ki`\epsilon > 0`}
 				there exists a {@html ki`\delta > 0`} such that
 				{@html kd`0<\left|x-a\right|<\delta\Rightarrow|f(x)-L|<\delta`}
 			{/snippet}
@@ -69,7 +69,7 @@
 		<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
 
 		<Theorem {levels}>
-			{#snippet statement()}
+			{#snippet title()}
 				<span
 					>{@html ki`\lim_{x \to a} f(x)=L \Leftrightarrow \lim_{x \to a^-} f(x)=\lim_{x \to a^+} f(x)=L`}</span
 				>
@@ -82,7 +82,7 @@
 		</Theorem>
 
 		<Theorem {levels}>
-			{#snippet statement()}
+			{#snippet title()}
 				<span>Limit Rules</span>
 			{/snippet}
 			{#snippet body()}
@@ -122,7 +122,7 @@
 		</Theorem>
 
 		<Theorem levels={0}>
-			{#snippet statement()}
+			{#snippet title()}
 				<span>The previous theorem, rephrased:</span>
 			{/snippet}
 			{#snippet body()}
@@ -172,7 +172,7 @@
 		</Definition>
 
 		<Theorem {levels}>
-			{#snippet statement()}
+			{#snippet title()}
 				Limits of Polynomials and Rational Functions
 			{/snippet}
 			{#snippet body()}
@@ -188,14 +188,14 @@
 		</Theorem>
 
 		<Theorem {levels}>
-			{#snippet statement()}
+			{#snippet title()}
 				The Squeeze Theorem
 			{/snippet}
 			{#snippet body()}
 				If {@html ki`f(x)\le g(x)\le h(x)`} for all {@html ki`x`} in some open interval interval containing
 				{@html ki`a`}, except possibly at {@html ki`a`} itself, and if
 				{@html kd`\lim_{x\to a}f(x)=\lim_{x\to a}h(x)=L`} then {@html kd`\lim_{x\to a}g(x)=L`}
-				(Similar results hold for one-sided 01limits.)
+				(Similar results hold for one-sided limits.)
 			{/snippet}
 		</Theorem>
 
@@ -221,23 +221,25 @@
 				Infinite Limits
 			{/snippet}
 			{#snippet body()}
-				Let {@html ki`f`} be a function defined at every number in some open interval containing {@html ki`f`},
-				(except possibly at {@html ki`a`} itself). As {@html ki`x`} approaches {@html ki`a`}, {@html ki`f(x)`}
-				<strong>tends to infinity</strong>
-				if, for any {@html ki`N>0`}, there exists a {@html ki`\delta>0`}
-				such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)>N`}. We write {@html ki`\displaystyle\lim_{x\to a}F(x)=+\infty`}.<br
-				/><br />
-				Let {@html ki`f`} be a function defined at every number in some open interval containing {@html ki`f`},
-				(except possibly at {@html ki`a`} itself). As {@html ki`x`} approaches {@html ki`a`}, {@html ki`f(x)`}
-				<strong>tends to negative infinity</strong>
-				if, for any {@html ki`N<0`}, there exists a {@html ki`\delta>0`}
-				such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)<N`}. We write {@html ki`\displaystyle\lim_{x\to a}F(x)=-\infty`}.<br
-				/>
+				<div>
+					Let {@html ki`f`} be a function defined at every number in some open interval containing {@html ki`f`},
+					(except possibly at {@html ki`a`} itself). As {@html ki`x`} approaches {@html ki`a`}, {@html ki`f(x)`}
+					<strong>tends to infinity</strong>
+					if, for any {@html ki`N>0`}, there exists a {@html ki`\delta>0`}
+					such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)>N`}. We write {@html ki`\displaystyle\lim_{x\to a}F(x)=+\infty`}.<br
+					/><br />
+					Let {@html ki`f`} be a function defined at every number in some open interval containing {@html ki`f`},
+					(except possibly at {@html ki`a`} itself). As {@html ki`x`} approaches {@html ki`a`}, {@html ki`f(x)`}
+					<strong>tends to negative infinity</strong>
+					if, for any {@html ki`N<0`}, there exists a {@html ki`\delta>0`}
+					such that {@html ki`0<|x-a|<\delta \Rightarrow f(x)<N`}. We write {@html ki`\displaystyle\lim_{x\to a}F(x)=-\infty`}.<br
+					/>
+				</div>
 			{/snippet}
 		</Definition>
 
 		<Theorem {levels}>
-			{#snippet statement()}
+			{#snippet title()}
 				{@html ki`\textsf{For any positive integer }r`}
 			{/snippet}
 			{#snippet body()}
@@ -270,6 +272,92 @@
 				</ol>
 			{/snippet}
 		</Definition>
+
+		<Definition {levels}>
+			{#snippet defn()}
+				Right and Left Continuity
+			{/snippet}
+			{#snippet body()}
+				<div>
+					{@html ki`f`} is right continuous at {@html ki`c`} if {@html ki`\displaystyle \lim_{x\to c^+} f(x)=f(c)`}
+					<br />
+					{@html ki`f`} is left continuous at {@html ki`c`} if {@html ki`\displaystyle \lim_{x\to c^-} f(x)=f(c)`}
+				</div>
+			{/snippet}
+		</Definition>
+
+		<Definition {levels}>
+			{#snippet defn()}
+				Continuity at an Endpoint
+			{/snippet}
+			{#snippet body()}
+				<div>
+					{@html ki`f`} is continuous at a left endpoint {@html ki`c`} of its domain if it is right continuous
+					there.
+					<br />
+					{@html ki`f`} is continuous at a right endpoint {@html ki`c`} of its domain if it is left continuous
+					there.
+				</div>
+			{/snippet}
+		</Definition>
+
+		<Definition {levels}>
+			{#snippet defn()}
+				Continuity on an Interval
+			{/snippet}
+			{#snippet body()}
+				<div>
+					{@html ki`f`} is <strong>continuous on interval</strong>
+					{@html ki`I`} if it is continuous at each point of {@html ki`I`}. <br />
+					{@html ki`f`} is a <strong>continuous function</strong> if {@html ki`f`} is continuous at every
+					point of its domain.
+				</div>
+			{/snippet}
+		</Definition>
+
+		<Theorem {levels}>
+			{#snippet title()}
+				&nbsp;
+			{/snippet}
+			{#snippet body()}
+				If functions {@html ki`f`} and {@html ki`g`} are continuous at {@html ki`a`}, then so are {@html ki`f\pm g`},
+				{@html ki`kf`} (where {@html ki`k`} is a constant), {@html ki`f\cdot g`} and {@html ki`f/g`}
+				(provided that {@html ki`g(a)\ne 0`}).
+			{/snippet}
+		</Theorem>
+
+		<Theorem {levels}>
+			{#snippet title()}
+				&nbsp;
+			{/snippet}
+			{#snippet body()}
+				A polynomial function is continuous at every number.
+			{/snippet}
+		</Theorem>
+
+		<Theorem {levels}>
+			{#snippet title()}
+				&nbsp;
+			{/snippet}
+			{#snippet body()}
+				A rational function is continuous at every number in its domain.
+			{/snippet}
+		</Theorem>
+
+		<Theorem {levels}>
+			{#snippet title()}
+				&nbsp;
+			{/snippet}
+			{#snippet body()}
+				If {@html ki`n`} is a positive integer and {@html ki`\displaystyle \sqrt[n]{x}`}, then
+				<ol>
+					<li>if {@html ki`n`} is odd, then {@html ki`f`} is continuous everywhere</li>
+					<li>
+						if {@html ki`n`} is even, then {@html ki`f`} is continuous at every positive number.
+					</li>
+				</ol>
+			{/snippet}
+		</Theorem>
 	</main>
 </div>
 
@@ -290,5 +378,9 @@
 	}
 	.center {
 		text-align: center;
+	}
+	div {
+		width: fit-content;
+		margin-inline: auto;
 	}
 </style>

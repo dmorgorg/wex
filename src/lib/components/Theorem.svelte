@@ -1,5 +1,5 @@
 <script>
-	let { statement, body, levels = 1 } = $props()
+	let { title, body, levels = 1 } = $props()
 
 	const level = $derived.by(() => {
 		if (![0, 1, 2, 3, 4].includes(levels)) {
@@ -18,7 +18,7 @@
 	class:_3-Theorem={level === 3}
 	class:_4-Theorem={level === 4}
 >
-	<h4 class="heading">{@render statement()}</h4>
+	<h4 class="heading">{@render title()}</h4>
 
 	<section class="body">{@render body()}</section>
 </blockquote>
@@ -93,8 +93,10 @@
 		font-family: alkesLightItalic;
 	}
 	section.body {
+		margin-bottom: 0;
+		margin-inline: auto;
 		padding-top: 1rem;
 		padding-bottom: 0;
-		margin-bottom: 0;
+		width: fit-content;
 	}
 </style>

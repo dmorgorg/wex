@@ -90,16 +90,14 @@
 
 	h4.heading {
 		font-size: 1em;
-		// padding-left: 0.5rem;
 		display: inline;
-		// height: 2rem;
-		// color: var(--math-primary);
 		font-family: alkesLightItalic;
 	}
 	section.body {
-		// font-size: 1rem;
+		margin-bottom: 0;
+		margin-inline: auto;
 		padding-top: 1rem;
 		padding-bottom: 0;
-		margin-bottom: 0;
+		width: fit-content;
 	}
 </style>
