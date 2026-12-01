@@ -195,7 +195,7 @@
 				If {@html ki`f(x)\le g(x)\le h(x)`} for all {@html ki`x`} in some open interval interval containing
 				{@html ki`a`}, except possibly at {@html ki`a`} itself, and if
 				{@html kd`\lim_{x\to a}f(x)=\lim_{x\to a}h(x)=L`} then {@html kd`\lim_{x\to a}g(x)=L`}
-				(Similar results hold for one-sided limits.)
+				(Similar results hold for one-sided 01limits.)
 			{/snippet}
 		</Theorem>
 

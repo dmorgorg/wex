@@ -52,6 +52,8 @@
 		--accent: var(--grey-dark);
 		background-color: white;
 		border: 3px solid var(--accent);
+		border-radius: 0.125em;
+		box-shadow: 2px 2px 12px 3px #ccc;
 		color: black;
 		display: flex;
 		flex-direction: column;

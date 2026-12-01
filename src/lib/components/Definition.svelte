@@ -43,6 +43,11 @@
 		margin-inline: 0;
 	}
 
+	blockquote {
+		border-radius: 0.125em;
+		box-shadow: 2px 2px 12px 3px #ccc;
+	}
+
 	.definition::before {
 		color: var(--definition-accent, var(--math-primary));
 		font-family: alkesItalic;

@@ -4,7 +4,7 @@
 	},
 	"include": ["src", "vite.config.ts"],
 	"exclude": [
-		"src/routes/math/calculus/limits/02infinity/+page.svelte",
+		"src/routes/math/calculus/01limits/02infinity/+page.svelte",
 		"src/routes/statics/01math/+page.svelte"
 	]
 }

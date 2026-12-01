@@ -14,7 +14,9 @@
 	<Header {topMatter} />
 	<main>
 		<div>
-			<a href="/math/calculus/limits/defs" class="defs">Limits: Definitions and Theorems</a>
+			<a href="/math/calculus/01limits/defs" class="defs"
+				>Limits and Continuity: Definitions and Theorems</a
+			>
 		</div>
 		<h4>1.3 Limits at Infinity and Infinite Limits</h4>
 
@@ -236,7 +238,7 @@
 					\lim_{x \to 1^+} \frac{1}{1-x}&=\frac{\lim_{x \to 1^+}1}{\lim_{x \to 1^+}1-x}=\frac{1}{\lim_{x \to 1^+}1-x}=\frac{1}{0^-}=-\infty \\
 				\end{aligned}					
 				`}
-				{@html kd`\textsf{ The left and right limits are different so} \lim_{x \to 1} \frac{1}{1-x} \textsf{does not exist}.`}
+				{@html kd`\textsf{ The left and right 01limits are different so} \lim_{x \to 1} \frac{1}{1-x} \textsf{does not exist}.`}
 				{@html kd`\left(\textsf{Note that } \lim_{x \to 1} \frac{1}{(1-x)^2}=+\infty.\right)`}
 			{/snippet}
 

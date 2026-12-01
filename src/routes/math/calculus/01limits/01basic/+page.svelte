@@ -14,7 +14,9 @@
 	<Header {topMatter} />
 	<main>
 		<div>
-			<a href="/math/calculus/limits/defs" class="defs">Limits: Definitions and Theorems</a>
+			<a href="/math/calculus/01limits/defs" class="defs"
+				>Limits and Continuity: Definitions and Theorems</a
+			>
 		</div>
 		<h4>1.1 Basic Limits</h4>
 

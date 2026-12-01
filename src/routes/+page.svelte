@@ -20,21 +20,27 @@
 							<li class="topic">
 								Limits and Continuity:
 								<ol class="sub-topic">
+									<!-- <li>
+										<a href="/math/calculus/01limits/defs">Definitions and Theorems.</a><br />
+									</li> -->
 									<li>
-										<a href="/math/calculus/limits/defs">Definitions and Theorems.</a><br />
-									</li>
-									<li>Examples:</li>
-									<li>
-										<a href="/math/calculus/limits/01basic">Limits&nbsp;of&nbsp;a&nbsp;Function</a>
-									</li>
-									<li>
-										<!-- the code is for non-breaking hyphen -->
-										<a href="/math/calculus/limits/02oneSided">One&#8209;sided&nbsp;Limits</a>
-									</li>
-									<li>
-										<a href="/math/calculus/limits/03infinity"
-											>Limits&nbsp;at&nbsp;Infinity&nbsp;and&nbsp;Infinite&nbsp;Limits</a
-										>
+										<a href="/math/calculus/01limits/defs">Definitions and Theorems.</a> Examples:
+										<ol class="inline sub-sub-topic">
+											<li>
+												<a href="/math/calculus/01limits/01basic"
+													>Limits&nbsp;of&nbsp;a&nbsp;Function</a
+												>
+											</li>
+											<li>
+												<!-- the code is for non-breaking hyphen -->
+												<a href="/math/calculus/01limits/02oneSided">One&#8209;sided&nbsp;Limits</a>
+											</li>
+											<li>
+												<a href="/math/calculus/01limits/03infinity"
+													>Limits&nbsp;at&nbsp;Infinity&nbsp;and&nbsp;Infinite&nbsp;Limits</a
+												>
+											</li>
+										</ol>
 									</li>
 								</ol>
 							</li>
@@ -116,6 +122,24 @@
 			}
 		}
 	}
+	ol.sub-sub-topic {
+		// border: 1px solid green;
+		counter-increment: topic-list;
+		counter-reset: sub-sub-topic-list;
+		margin-left: 0;
+		padding-left: 0;
+		li {
+			&:not(:last-child)::after {
+				content: '\00A0\00A0\00A0\00A0';
+			}
+		}
+		li a {
+			counter-increment: sub-sub-topic-list;
+			&::before {
+				content: counter(topic-list) '.' counter(sub-sub-topic-list) '.\00A0';
+			}
+		}
+	}
 	.no-number {
 		list-style-type: none;
 	}
@@ -127,6 +151,8 @@
 		text-decoration: none;
 		&:hover {
 			text-decoration: underline;
+			color: black;
+			font-weight: 500;
 		}
 	}
 	.discipline {

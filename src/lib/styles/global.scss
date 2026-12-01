@@ -14,11 +14,11 @@
 
 	--math-primary: #0a0;
 	// --math-scrollbar-color: #0a0;
-	--math-scrollbar-color-hover: #060;
+	--math-scrollbar-color-hover: #080;
 	--math-white: #f8fff8;
 
 	--statics-primary: #b80000;
-	--statics-scrollbar-color-hover: #c00;
+	--statics-scrollbar-color-hover: #800;
 	--statics-white: #f3efef;
 
 	--fluids-primary: #0aa;
@@ -222,7 +222,7 @@ body {
 }
 /* Compensate by reducing space around display math */
 .katex-display {
-	padding-top: 0.75em;
+	padding-top: 0;
 
 	// line-height: 2;
 	// border: 1px solid black;
