@@ -102,7 +102,7 @@
 		}
 		// calculus
 		li.subject {
-			font-size: 0.9em;
+			font-size: 0.8em;
 			list-style-type: none;
 			padding-left: 0;
 			margin-left: 0;

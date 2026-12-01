@@ -229,7 +229,6 @@ blockquote {
 }
 blockquote.definition, blockquote.theorem {
   border-width: 3px;
-  font-size: 95%;
   line-height: 1.1;
 }
 blockquote.definition .body .katex-display, blockquote.theorem .body .katex-display {
@@ -249,36 +248,33 @@ blockquote .katex {
     display: none;
   }
   html {
-    font-size: 16px;
+    font-size: 15px;
   }
 }
 @media (min-width: 512px) {
   html {
-    font-size: 20px;
+    font-size: 16px;
+  }
+}
+@media (min-width: 768px) {
+  html {
+    font-size: 18px;
   }
   .container main {
     padding: 1em 3em;
   }
 }
-@media (min-width: 768px) {
-  html {
-    font-size: 22px;
-  }
-  .container main {
-    padding: 1em 6em;
-  }
-}
 @media (min-width: 1024px) {
   html {
-    font-size: 26px;
+    font-size: 20px;
   }
   .container main {
-    padding: 1em 8em;
+    padding: 1em 5em;
   }
 }
 @media (min-width: 1600px) {
   html {
-    font-size: 30px;
+    font-size: 22px;
   }
   .container main {
     padding: 1em 10em;

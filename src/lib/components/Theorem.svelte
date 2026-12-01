@@ -43,8 +43,14 @@
 		margin-inline: 0;
 	}
 
+	blockquote {
+		border-radius: 0.125em;
+		box-shadow: 2px 2px 12px 3px #ccc;
+		font-size: 1em;
+	}
+
 	.theorem::before {
-		color: var(--theorem-accent, var(--math-primary));
+		color: var(--math-primary);
 		font-family: alkesItalic;
 		font-weight: bold;
 		text-decoration: underline;
@@ -83,11 +89,7 @@
 	}
 
 	h4.heading {
-		font-size: 1rem;
-		// padding-left: 0.5rem;
 		display: inline;
-		height: 2rem;
-		// color: var(--math-primary);
 		font-family: alkesLightItalic;
 	}
 	section.body {

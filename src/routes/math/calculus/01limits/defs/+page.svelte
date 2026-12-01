@@ -256,6 +256,20 @@
 				</ol>
 			{/snippet}
 		</Theorem>
+
+		<Definition {levels}>
+			{#snippet defn()}
+				Continuity at a Point
+			{/snippet}
+			{#snippet body()}
+				A function {@html ki`f`} is continuous at {@html ki`a`} if and only if
+				<ol>
+					<li>{@html ki`f(a)`} exists</li>
+					<li>{@html ki`\displaystyle \lim_{x\to a} f(x)`} exists</li>
+					<li>{@html ki`\displaystyle \lim_{x\to a} f(x)=f(a)`}</li>
+				</ol>
+			{/snippet}
+		</Definition>
 	</main>
 </div>
 
